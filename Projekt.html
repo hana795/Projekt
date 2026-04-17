@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta type="author" value="Hana Křiváková + ChatGPT">
+  <meta charset="UTF-8">
+  <title>Tajemství oceánů</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+      background-size: cover;
+      background-attachment: fixed;
+      color: #ffffff;
+    }
+
+    nav {
+      background: rgba(0,0,50,0.8);
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px;
+      background: rgba(0, 0, 0, 0.6);
+      margin: 20px;
+      border-radius: 15px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 48px;
+    }
+
+    h2 {
+      font-size: 30px;
+      border-bottom: 2px solid white;
+      padding-bottom: 10px;
+    }
+
+    img {
+      width: 100%;
+      max-width: 400px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+
+    .accordion {
+      cursor: pointer;
+      padding: 15px;
+      background: #004080;
+      margin-top: 10px;
+      border: none;
+      width: 100%;
+      text-align: left;
+      color: white;
+      font-size: 18px;
+    }
+
+    .panel {
+      display: none;
+      padding: 15px;
+      background: #00264d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,50,0.8);
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#domu">Domů</a>
+  <a href="#zivot">Mořský život</a>
+  <a href="#hloubky">Hlubiny</a>
+  <a href="#kontakt">Kontakt</a>
+</nav>
+
+<section id="domu">
+  <h1>Tajemství oceánů</h1>
+  <h2>Objevujte neznámé</h2>
+  <p>Oceány pokrývají více než 70 % povrchu Země a skrývají nespočet tajemství. Jsou domovem pro obrovské množství organismů a hrají klíčovou roli v regulaci klimatu naší planety.</p>
+  <p>Od tropických korálových útesů až po ledové vody Arktidy – oceány jsou plné kontrastů a překvapení.</p>
+  <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21" alt="Ocean">
+  <div style="text-align:center; margin-top:20px;">
+    <a href="#domu" style="color:#66ccff;">Zpět nahoru</a>
+  </div>
+</section>
+
+<section id="zivot">
+  <h2>Mořský život</h2>
+  <p>V oceánech žijí miliony druhů organismů od mikroskopických planktonů po obrovské velryby. Každý druh má svou unikátní roli v ekosystému.</p>
+
+  <button class="accordion">Ryby</button>
+  <div class="panel">
+    <p>Ryby tvoří největší skupinu obratlovců v oceánech. Existují tisíce druhů ryb, které se liší velikostí, tvarem i způsobem života.</p>
+    <p>Některé ryby žijí v hejnech, aby se chránily před predátory, zatímco jiné jsou samotářské. Mnoho druhů má schopnost měnit barvy nebo se maskovat.</p>
+    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5" alt="Ryby">
+  </div>
+
+  <button class="accordion">Savci</button>
+  <div class="panel">
+    <p>Mořští savci, jako jsou velryby, delfíni nebo tuleni, patří mezi nejinteligentnější živočichy na planetě.</p>
+    <p>Delfíni komunikují pomocí zvuků a jsou známí svou hravostí. Velryby dokážou urazit tisíce kilometrů během migrace.</p>
+    <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2" alt="Delfín">
+  </div>
+
+  <button class="accordion">Korály</button>
+  <div class="panel">
+    <p>Korály nejsou rostliny, ale drobní živočichové, kteří vytvářejí rozsáhlé útesy. Tyto útesy jsou domovem pro tisíce dalších druhů.</p>
+    <p>Korálové útesy jsou velmi citlivé na změny teploty a znečištění, proto jsou ohroženy změnou klimatu.</p>
+    <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98" alt="Korály">
+  </div>
+  <div style="text-align:center; margin-top:20px;">
+    <a href="#domu" style="color:#66ccff;">Zpět nahoru</a>
+  </div>
+</section>
+
+<section id="zajimavosti">
+  <h2>Zajímavosti o oceánech</h2>
+  <p>Klikněte na jednotlivé položky a objevte fascinující fakta.</p>
+
+  <button class="accordion">Nejhlubší místo</button>
+  <div class="panel"><p>Nejhlubší místo na Zemi je Mariánský příkop, který dosahuje hloubky přes 11 000 metrů.</p></div>
+
+  <button class="accordion">Kolik víme o oceánech?</button>
+  <div class="panel"><p>Odhaduje se, že jsme prozkoumali méně než 10 % oceánů. Většina zůstává neznámá.</p></div>
+
+  <button class="accordion">Svítící organismy</button>
+  <div class="panel"><p>Někteří mořští živočichové dokážou vytvářet světlo – tento jev se nazývá bioluminiscence.</p></div>
+
+  <button class="accordion">Největší živočich</button>
+  <div class="panel"><p>Plejtvák obrovský je největší živočich, který kdy žil na Zemi.</p></div>
+  <div style="text-align:center; margin-top:20px;">
+    <a href="#domu" style="color:#66ccff;">Zpět nahoru</a>
+  </div>
+</section>
+
+<section id="hloubky">
+  <h2>Hlubiny oceánu</h2>
+  <p>Nejhlubší části oceánů jsou téměř neprozkoumané a panují zde extrémní podmínky – vysoký tlak, tma a nízké teploty.</p>
+  <p>Přesto zde existují organismy, které se těmto podmínkám dokázaly přizpůsobit, například bioluminiscenční živočichové, kteří si sami vytvářejí světlo.</p>
+  <div style="text-align:center; margin-top:20px;">
+    <a href="#domu" style="color:#66ccff;">Zpět nahoru</a>
+  </div>
+</section>
+
+<section id="kontakt">
+  <h2>Kontakt</h2>
+  <p>Máte zájem o více informací? Napište nám a rádi vám odpovíme.</p>
+  <a href="#domu">Zpět nahoru</a>
+  <div style="text-align:center; margin-top:20px;">
+    <a href="#domu" style="color:#66ccff;">Zpět nahoru</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Tajemství oceánů</p>
+</footer>
+
+<script>
+  const acc = document.querySelectorAll(".accordion");
+  acc.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const panel = btn.nextElementSibling;
+      panel.style.display = panel.style.display === "block" ? "none" : "block";
+    });
+  });
+</script>
+
+</body>
+</html>
